@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F7F3F5;
+    color: #2E2E2E;
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    background-color: #BFA6A0;
+    color: #2E2E2E;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo{
+    font-size: 25px;
+}
+
+a{
+    color: #2E2E2E;    
+    text-decoration: none;  
+}
+
+.menu-principal{
+    display: flex;  
+    list-style: none;  
+    font-size: 15px;   
+    width: 300px; 
+    justify-content: space-between;  
+}
+
+nav ul li a:hover {
+    background-color: #F7F3F5;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #DDDDDD;
+    font-size: 18px;
+    color: #5E4B56;
+    font-family: Arial, sans-serif;
+}
+
+
+main {
+    display: flex;
+    flex-direction: row-reverse; 
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    max-width: 1100px;
+    height: 500px;
+    margin: 0 auto;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+
+.img-princi img {
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+#welcome {
+    max-width: 600px;
+}
+
+#welcome h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.descricao {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #BFA6A0;
+    color: #2E2E2E;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.top-footer {
+    width: 100%;
+    max-width: 1000px;
+    padding: 20px 0 15px;
+    margin: auto;  
+    display: flex;   
+    justify-content: space-between;
+}
+
+.rodape-lado, .rodape-meio {
+    font-size: 12px;
+    margin: 8px 0;
+}
+
+footer h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #2E2E2E;
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.round-bt{
+    display: inline-block;
+    margin: 0 5px;
+    color: #2E2E2E;
+    background-color: #F7F3F5;
+    border-radius: 50%;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+
+.icones-rodape a:hover {
+    background-color: #f3dcdc;
+}
+
+.img-avatar img {
+    width: 300px;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+#sobre {
+    max-width: 600px;
+}
+
+.texto-sobre {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+.projeto img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0; 
+}
+
+.projeto {
+  display: flex;
+  gap: 20px;
+  background-color: #fff;
+  border: 1px solid #DDDDDD;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  align-items: center;  
+}
+
+.projeto img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  
+}
+
+.projeto-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  text-align: center;      
+}
+
+.projeto-texto h3 {
+  font-size: 22px;
+  margin-bottom: 30px;
+  color: #8C7B75;
+}
+
+.projeto-texto p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.meus-projetos {
+  min-height: 800px; 
+  padding: 80px 30px; 
+}
+
+
+
+.contato-formulario {
+    max-width: 400px;
+    margin: 80px auto;
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 12px;
+    
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.aviso {
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+button,
+input[type="submit"] {
+    background-color: #BFA6A0;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #ad9e9b;
+}
+
+#resp {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+}
+
